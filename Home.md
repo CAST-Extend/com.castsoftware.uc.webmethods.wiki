@@ -17,7 +17,7 @@ The application boundary has webMethods Integration Server source code.
 * Technology: webMethods Integration Server
 * Techno type: EAI / BPM
 * KD: Yes
-* FP count: Yes
+* FP count: Yes (some customers use it to compute AFP)
 * Sizing: Yes
 * Quality: Yes
 
@@ -25,17 +25,25 @@ The application boundary has webMethods Integration Server source code.
 
 ## 2.0 Language versions compatibility
 
-| webMethods Version   | Supported   | Comment             |
-| -------------------  | ----------- |  ------------------ |
-| V8                   | Yes         | To be confirmed     |
+| webMethods Version                      | Supported   | Comment                                       |
+| --------------------------------------  | ----------- |  -------------------------------------------- |
+| webMethods Integration Server 10.x      | TBD         |                                               |
+| webMethods Integration Server 9.x       | TBD         |                                               |
+| webMethods Integration Server 8.0       | TBD         |                                               |
+| webMethods Integration Server 7.1.x     | Yes         |                                               |
+| webMethods Integration Server 6.5 SP1   | Yes         |                                               |
+| webMethods Integration Server 6.1       | Yes         |                                               |
+| webMethods Integration Server 6.0.1     | Yes         | Used to develop the solution, in 2006         |
+
 
                                             
 
 
 ## 2.1 CAST AIP Compatibility
 
-This extension is compatible with **all AIP versions from 7.3.0 to 8.2.7**, and will be also in future versions.
+This extension is compatible with **some versions of AIP from 7.3.0 to 8.2.7**, and will be also in future versions.
 It relies on Universal Importer.
+For the exact versions supported, you should align on service packs qualified for [Siebel v5.x](http://doc.castsoftware.com/display/DOCEXT/Siebel+5.0+-+Release+Notes#Siebel5.0-ReleaseNotes-CASTAIPcompatibility) and PeopleSoft 5.x, since Universal Importer is not always operational.
 
 # Supported DBMS servers
 
@@ -43,18 +51,17 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 | CAST AIP release       | CSS2 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
 ## 2.2 Other technology compatibility
 No additional information available
 
 ## 2.3 Recent implementations 
 
-| Date             | CAST version |  Extension version | Key notes     |
-| ---------------- | ------------ |  ----------------- | ------------- |
-| November 2017    | 8.1.0        | 1.0.0-funcrel      |  see BBA      |
-| September 2016   | 8.1.0        | 2.2.6              |  see Dhiraj   |
-| xxx 2017         | 8.2.5        | 2.2.6              |  see Shruthi  |
+| Date             | CAST version |  Extension version          | Key notes     |
+| ---------------- | ------------ |  -------------------------- | ------------- |
+| February 2016    | 7.3.5        | 3.1 + custom postprocessor  |  see AGR      |
+
  
 # 3. Prerequisites & Installation
 
@@ -82,12 +89,11 @@ Then, the .aux files will be delivered through the DMT, and a **Universal Analyz
 ## 4.3 Extension of Technology Coverage, with UA/UI
 In case of UA/UI, the Extension is extending technology coverage for CAST operations. The specifics below indicate how to operate such Extension.
 
-The source code for webMethods IS need to be delivered with the following file extensions:
+The source code for webMethods IS need to be submitted to preprocessing with the following file extensions:
 
 | Source Type   | Required Extension|  Mandatory/Optional |  Comment                                                   |
 | ------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
 | Program Files | *.p               |                     |                                                            |
-| Program Files | *.w               |                     |.w is for GUI programs                                      |
 
 
 ### Pre-processors for UAs/UIs
@@ -113,7 +119,12 @@ No additional information is available
 
 | 61001       | Architecture - Multi-Layers and Data Access                                                   | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2400120     | Progress: Avoid External Procedures with a high Fan-out                                       |
+| 2400120     | webMethods: Top level Services Critical Attributes Settings                                   |
+| 2400120     | webMethods: Top level Services Critical Attributes Settings                                   |
+| 2400120     | webMethods: Top level Services Critical Attributes Settings                                   |
+| 2400120     | webMethods: Top level Services Critical Attributes Settings                                   |
+webMethods: Avoid non public Services Calls
+
 
 
 | 66009       | Architecture - Reuse                                                                          | 
