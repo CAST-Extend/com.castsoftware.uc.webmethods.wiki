@@ -119,13 +119,20 @@ No additional information is available
 
 | 61001       | Architecture - Multi-Layers and Data Access                                                   | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2400120     | webMethods: Top level Services Critical Attributes Settings                                   |
-| 2400120     | webMethods: Top level Services Critical Attributes Settings                                   |
-| 2400120     | webMethods: Top level Services Critical Attributes Settings                                   |
-| 2400120     | webMethods: Top level Services Critical Attributes Settings                                   |
-webMethods: Avoid non public Services Calls
+| 2000014     | webMethods: Top level Services Critical Attributes Settings                                   |
+| 2000020     | webMethods: Avoid non public Services Calls                                                   |
+| 2000106     | webMethods: Verify that the existing package dependencies have been declared                  |
+| 2000196     | webMethods: Avoid circular dependencies between packages                                      |
+| 2000210     | webMethods: Avoid non public native Services Calls from Flow                                  |
+| 2000214     | webMethods: Avoid non public native Services Calls from Java Services                         |
 
-
+| 61013       | Architecture - Object-level Dependencies                                                      | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2000028     | webMethods: Avoid Startup Services outside Startup Folder                                     |
+| 2000030     | webMethods: Avoid Shutdown Services outside Shutdown Folder                                   |
+| 2000170     | webMethods: A service should not be called more than X times                                  |
+| 2000180     | webMethods: Avoid calls to services in LOOP                                                   |
+| 2000208     | webMethods: Avoid multiple LOOPs in service                                                   |
 
 | 66009       | Architecture - Reuse                                                                          | 
 | ------------|:----------------------------------------------------------------------------------------------|
