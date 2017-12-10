@@ -126,6 +126,7 @@ No additional information is available
 | 2000210     | webMethods: Avoid non public native Services Calls from Flow                                  |
 | 2000214     | webMethods: Avoid non public native Services Calls from Java Services                         |
 
+
 | 61013       | Architecture - Object-level Dependencies                                                      | 
 | ------------|:----------------------------------------------------------------------------------------------|
 | 2000028     | webMethods: Avoid Startup Services outside Startup Folder                                     |
@@ -134,33 +135,66 @@ No additional information is available
 | 2000180     | webMethods: Avoid calls to services in LOOP                                                   |
 | 2000208     | webMethods: Avoid multiple LOOPs in service                                                   |
 
-| 66009       | Architecture - Reuse                                                                          | 
-| ------------|:----------------------------------------------------------------------------------------------|
-| 2400160     | Avoid Too Many Copy Pasted Artifacts (Progress custom params)                                 |
 
 | 61009       | Complexity - Algorithmic and Control Structure Complexity                                     | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2400180     | Progress: Avoid External Procedures with High Cyclomatic Complexity                           |
+| 2000016     | webMethods: Avoid folder containing too many Services                                         |
+| 2000116     | webMethods: Avoid MAPs containing more than 2 Transformers                                    |
+| 2000152     | webMethods: Avoid REPEAT in service flows                                                     |
 
 
-| 61027       | Dead code (static)                                                                            | 
+| 61031       | Complexity - Empty Code                                                                       | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2400320     | Progress: Avoid unreferenced External Procedures                                              |
+| 2000040     | webMethods: Avoid disabled Steps                                                              |
+
+
+| 61017       | Documentation - Naming Convention Conformity                                                  | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2000000     | webMethods: Folder Naming Convention                                                          |
+| 2000006     | webMethods: Java Services Naming Convention                                                   |
+| 2000008     | webMethods: Flow Services Naming convention                                                   |
+| 2000010     | webMethods: Document Naming Convention                                                        |
+| 2000012     | webMethods: Trigger Naming Convention                                                         |
+| 2000160     | webMethods: Packages Naming Convention                                                        |
+| 2000182     | webMethods: Root Folder Naming Convention                                                     |
+| 2000220     | webMethods: Dictionary Naming Convention - prefix control                                     |
+| 2000222     | webMethods: Schema Naming Convention - prefix control                                         |
+| 2000224     | webMethods: WebService Descriptor Naming Convention - prefix control                          |
+
+
+| 61006       | Documentation - Style Conformity                                                              | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2000198     | webMethods: Limit variables scope in Flow commands                                            |
+| 2000202     | webMethods: Use Group mapping instead of simple mappings when it is possible                  |
+| 2000204     | webMethods: Drop unused variables                                                             |
 
 
 | 61028       | Documentation - Volume of Comments                                                            | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2400530     | Progress: Avoid undocumented External Procedures                                              |
+| 2000004     | webMethods: Avoid undocumented Flow steps                                                     |
 
 
 | 61019       | Efficiency - SQL and Data Handling Performance                                                | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2400560     | Progress: Avoid tables not having at an index                                                 |
+| 2000042     | webMethods: Avoid statefull High Level Services                                               |
+| 2000050     | webMethods: Avoid debug code in Production                                                    |
+| 2000104     | webMethods: Avoid calling cached services from Invoke                                         |
+| 2000118     | webMethods: Avoid abusive auditing levels on Services                                         |
+| 2000120     | webMethods: Avoid calling appendToXXXList                                                     |
+| 2000162     | webMethods: Use lexical expressions for trigger filters                                       |
+| 2000164     | webMethods: Clear pipeline for audited services                                               |
+| 2000168     | webMethods: Use volatile documents for request/replies made through the Broker                |
+| 2000178     | webMethods: Don't use too many lexical expressions in trigger filters                         |
+| 2000190     | webMethods: Avoid validating service inputs/outputs.                                          |
+| 2000192     | webMethods: Avoid watt.server.auditStore set to "local"                                       |
+| 2000194     | webMethods: Correctly adjust ThreadPool                                                       |
+| 2000200     | webMethods: Data transformation service should be called from transformers                    |
+| 2000206     | webMethods: Destroy IdataCursor objects after they are used                                   |
 
 
 | 61022       | Volume - Number of Components                                                                 | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2400860     | Progress: Avoid External procedures with too many internal procedures                         |
+| 2400860     | webMethods: Clear pipeline for audited services                         |
 
 | 61023       | Volume - Number of LOC                                                                        | 
 | ------------|:----------------------------------------------------------------------------------------------|
