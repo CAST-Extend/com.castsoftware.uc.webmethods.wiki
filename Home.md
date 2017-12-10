@@ -115,11 +115,56 @@ In addition, the following Quality Rules and technical sizes will be available i
 No additional information is available
 
 ## 5.2 Object types
-* Progress Program
+
+Upon analysis of webMethods flow (IS) and Modeler export files, the following objects can be created:
+
+| rid   | icon   | Object type (description)     |
+| ----- | ------ |  ---------------------------- |
+| <rid> | <icon> | WebMethods Integration Server |
+| <rid> | <icon> | WebMethods Package |
+| <rid> | <icon> | WebMethods Folder |
+| <rid> | <icon> | WebMethods Service |
+| <rid> | <icon> | WebMethods Flow Service |
+| <rid> | <icon> | WebMethods Java Service |
+| <rid> | <icon> | WebMethods Adapter Service |
+| <rid> | <icon> | WebMethods Trigger |
+| <rid> | <icon> | WebMethods Document |
+| <rid> | <icon> | WebMethods Specification |
+| <rid> | <icon> | WebMethods ConnectionData |
+| <rid> | <icon> | WebMethods Adapter |
+| <rid> | <icon> | WebMethods FlatFile Schema |
+| <rid> | <icon> | WebMethods Document Part Holder |
+| <rid> | <icon> | WebMethods WebService Descriptor |
+| <rid> | <icon> | WebMethods Schema |
+| <rid> | <icon> | WebMethods Record |
+| <rid> | <icon> | WebMethods Flow Invoke |
+| <rid> | <icon> | WebMethods Flow Loop |
+| <rid> | <icon> | WebMethods Flow Branch |
+| <rid> | <icon> | WebMethods Flow Sequence |
+| <rid> | <icon> | WebMethods Flow Exit |
+| <rid> | <icon> | WebMethods Flow Retry |
+| <rid> | <icon> | WebMethods Flow Map |
+| <rid> | <icon> | WebMethods Trigger Condition |
+| <rid> | <icon> | WebMethods Unused Parameter |
+| <rid> | <icon> | WebMethods JMS Queue |
+| <rid> | <icon> | WebMethods Adapter Notification |
+| <rid> | <icon> | WebMethods JDBC Adapter Service |
+| <rid> | <icon> | WebMethods ERP Adapter Service |
+| <rid> | <icon> | WebMethods Modeler Business Process |
+| <rid> | <icon> | WebMethods Modeler Action Node |
+| <rid> | <icon> | WebMethods Modeler Data Item |
+| <rid> | <icon> | WebMethods Modeler Group Node |
+| <rid> | <icon> | WebMethods Modeler Control Connection |
+| <rid> | <icon> | WebMethods Modeler Entity Folder |
+| <rid> | <icon> | WebMethods Modeler File |
+| <rid> | <icon> | WebMethods Modeler Sub Process Node |
+
 
 
 ## 5.3 Links
-<image>
+
+The list of links can been be reverse engineered from the metamodel.xml.
+This is a WIP.
 
 ## 5.4 Quality Rules
 
