@@ -17,11 +17,11 @@ The application boundary has webMethods Integration Server source code.
 * Technology: **webMethods Integration Server**
 * Techno type: **EAI / BPM**
 
-This extension provides the following support:
-Quality and Sizing: a green tick indicates that this extension provides sufficient granularity in object and links representation, allowing the various flavors of Knowledge Discovery and Impact Analysis (Enlighten and reports).       
-Function Points (transactions): a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported.        
-Quality : a green tick indicates that this extension has a minimum set of Quality Rules.         
-Sizing : a green tick indicates that this extension can measure Technical Size (Number of each object types).      
+This extension provides the following support:        
+**Quality and Sizing:** a green tick indicates that this extension provides sufficient granularity in object and links representation, allowing the various flavors of Knowledge Discovery and Impact Analysis (Enlighten and reports).       
+**Function Points (transactions):** a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported.        
+**Quality:** a green tick indicates that this extension has a minimum set of Quality Rules.         
+**Sizing:** a green tick indicates that this extension can measure Technical Size (Number of each object types).      
 
 
 | KD       | Function Points (transactions) | Quality | Sizing |
