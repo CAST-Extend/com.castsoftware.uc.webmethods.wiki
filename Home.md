@@ -192,14 +192,45 @@ No additional information is available
 | 2000206     | webMethods: Destroy IdataCursor objects after they are used                                   |
 
 
-| 61022       | Volume - Number of Components                                                                 | 
+| 61014       | Programming Practices - Error and Exception Handling                                          | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2400860     | webMethods: Clear pipeline for audited services                         |
+| 2000110     | webMethods: Top level services must use a standard Exception handling                         |
+| 2000112     | webMethods: Start and Commit Transaction verification                                         |
+| 2000114     | webMethods: Commit and RollbackTransaction verification                                       |
+
+
+| 61015       | Programming Practices - File Organization Conformity                                          | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2000026     | webMethods: Avoid non authorized Folder Structure                                             |
+| 2000188     | webMethods: Structure Convention                                                              |
+| 2000216     | webMethods: Avoid Empty Folders                                                               |
+| 2000218     | webMethods: Avoid Packages with more than one root Folder                      |
+
+
+| 61020       | Programming Practices - Modularity and OO Encapsulation Conformity                            | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2000036     | webMethods: Avoid Service without Signature                                                   |
+
+
+| 61024       | Programming Practices - Structuredness                                                        | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2000108     | webMethods: Limit the use of Set in Pipeline                                                  |
+
+
+| 66063       | Secure Coding - API Abuse                                                                     | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2000100     | webMethods: Java Services dangerous calls                                                     |
+| 2000102     | webMethods: Java Services calls to System.out or printStackTrace                              |
+
+
+| 66062       | Secure Coding - Input Validation                                                              | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2000038     | webMethods: ACL Services Settings                                                             |
+
 
 | 61023       | Volume - Number of LOC                                                                        | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2400880     | Progress: Avoid large External Procedures - too many Lines of Code                            |
-
+| 2000158     | webMethods: Limit the size of flow services                                                   |
 
 
 # 6. Known Limitations
