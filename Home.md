@@ -297,7 +297,8 @@ Documenting is a WIP.
 * TBC
 
 ## 6.2 Possible evolutions
-* integrated the postprocessing inside the preprocessor, in one unique process.    
+* integrated the postprocessing inside the preprocessor, in one unique process.  
+* Update in TOOLS/1_PREPROCESSOR/Webmethods.cfg the List of packages to considered wM public packages and that are not analyzed and create entries for 700,800,900, 1000 versions of wM.  
 
 # 7. Components Present in the Package
 The following list indicates all the elements/components of the technical package.
