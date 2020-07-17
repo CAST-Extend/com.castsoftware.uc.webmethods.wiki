@@ -35,9 +35,9 @@ This extension provides the following support:
 
 | webMethods Version                      | Supported   | Comment                                       |
 | --------------------------------------  | ----------- |  -------------------------------------------- |
-| webMethods Integration Server 10.x      | TBD         |                                               |
-| webMethods Integration Server 9.x       | TBD         |                                               |
-| webMethods Integration Server 8.0       | TBD         |                                               |
+| webMethods Integration Server 10.x      | Yes         | 10.3 analyzed regularly in 2020               |
+| webMethods Integration Server 9.x       | Yes         |                                               |
+| webMethods Integration Server 8.0       | Yes         |                                               |
 | webMethods Integration Server 7.1.x     | Yes         |                                               |
 | webMethods Integration Server 6.5 SP1   | Yes         |                                               |
 | webMethods Integration Server 6.1       | Yes         |                                               |
@@ -49,9 +49,9 @@ This extension provides the following support:
 
 ## 2.1 CAST AIP Compatibility
 
-This extension is compatible with **some versions of AIP from 7.3.0 to 8.2.7**, and will be also in future versions.
-It relies on Universal Importer.
-For the exact versions supported, you should align on service packs qualified for [Siebel v5.x](http://doc.castsoftware.com/display/DOCEXT/Siebel+5.0+-+Release+Notes#Siebel5.0-ReleaseNotes-CASTAIPcompatibility) and PeopleSoft 5.x, since Universal Importer is not always operational.
+This extension is compatible with **AIP from 7.3.0 to 8.3.25**, and will be also in future versions.
+It relies on `Universal Importer`, and on `DMT Generic Extractor` entry.
+It is not compatible with AIP Console as of Console 1.17.1 / july 2020. See [Console limitations](https://doc.castsoftware.com/display/AIPCONSOLE/Current+constraints+and+limitations#Currentconstraintsandlimitations-AIPConsoledoesnotsupportalltechnologiesalreadysupportedbyCASTAIP). 
 
 # Supported DBMS servers
 
@@ -69,7 +69,8 @@ No additional information available
 | Date             | CAST version |  Extension version          | Key notes     |
 | ---------------- | ------------ |  -------------------------- | ------------- |
 | February 2016    | 7.3.5        | 3.1 + custom postprocessor  |  see AGR      |
-
+| 2018-2019        | 8.3.6        | 3.1 + custom postprocessor  |  see AGR      |
+| July 2020        | 8.3.16       | 3.1 + custom postprocessor  |  see AGR      |
  
 # 3. Prerequisites & Installation
 
@@ -92,12 +93,14 @@ TBD
 
 ## 4.2 Analysis Strategy
 This analyzer relies on a preprocessor to analyze webMethods export files (packages).
-Then, the .aux files will be delivered through the DMT, and a **Universal Analyzer job** will process the object and links instances.
+Then, the .uax files will be delivered through the DMT, and a **Universal Analyzer job** will process the object and links instances.
 
 ## 4.3 Extension of Technology Coverage, with UA/UI
 In case of UA/UI, the Extension is extending technology coverage for CAST operations. The specifics below indicate how to operate such Extension.
 
-The source code for webMethods IS need to be submitted to preprocessing with the following file extensions:
+The source code for webMethods IS needed to be submitted to preprocessing with the following file extensions:
+
+WORK IN PROGRESS : wM SCDI to be completed in below table
 
 | Source Type   | Required Extension|  Mandatory/Optional |  Comment                                                   |
 | ------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
@@ -164,7 +167,7 @@ Upon analysis of webMethods flow (IS) and Modeler export files, the following ob
 ## 5.3 Links
 
 The list of links can been be reverse engineered from the metamodel.xml.
-This is a WIP.
+Documenting is a WIP.
 
 ## 5.4 Quality Rules
 
@@ -287,14 +290,14 @@ This is a WIP.
 
 
 # 6. Known Limitations
-TBD
-
+  
 ## 6.1 Limitations
+* adapters outside of JDC and SAP are not taken into account  
 * new features introduced in wM 8.x and 9.x are not detected
 * TBC
 
 ## 6.2 Possible evolutions
-TBD
+* integrated the postprocessing inside the preprocessor, in one unique process.    
 
 # 7. Components Present in the Package
 The following list indicates all the elements/components of the technical package.
