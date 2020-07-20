@@ -98,13 +98,23 @@ Then, the .uax files will be delivered through the DMT, and a **Universal Analyz
 ## 4.3 Extension of Technology Coverage, with UA/UI
 In case of UA/UI, the Extension is extending technology coverage for CAST operations. The specifics below indicate how to operate such Extension.
 
-The source code for webMethods IS needed to be submitted to preprocessing with the following file extensions:
-
-WORK IN PROGRESS : wM SCDI to be completed in below table
+The source code for webMethods IS need to be submitted to preprocessing with the following file extensions:
 
 | Source Type   | Required Extension|  Mandatory/Optional |  Comment                                                   |
 | ------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
-| Program Files | *.p               |                     |                                                            |
+| Flow services| flow.xml, node.ndf, node.idf, ...  | Mandatory  |                                                     |
+| Java services| *.java                             | Mandatory  |                                                     |
+| ACL files    | *_nodeACLS.xml                     | Optional   | If absent, then simply ignore or disable the quality rule XXXX |
+| Connection definition files| *.xml                | Optional   | If absent, then simply ignore or disable the quality rule XXXX |
+
+The folder structure must be same as under IntegrationServer root folder :     
+webMethods6   
+    IntegrationServer   
+         lib    
+         packages    
+  
+The packages folder contains the standard (pub, wm, …) and customer specific packages.     
+If you deliver the IntegrationServer directory, purge all directories (logs, datastore, doc, …) except packages and lib (especially the logs directory!).
 
 
 ### Pre-processors for UAs/UIs
