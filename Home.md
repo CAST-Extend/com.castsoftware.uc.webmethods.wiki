@@ -36,7 +36,7 @@ This extension provides the following support:
 | webMethods Version                      | Supported   | Comment                                       |
 | --------------------------------------  | ----------- |  -------------------------------------------- |
 | webMethods Integration Server 10.x      | Yes         | 10.3 analyzed regularly in 2020               |
-| webMethods Integration Server 9.x       | Yes         |                                               |
+| webMethods Integration Server 9.x       | Yes         | 9.12.0.0.91 to be analyzed in August 2020           |
 | webMethods Integration Server 8.0       | Yes         |                                               |
 | webMethods Integration Server 7.1.x     | Yes         |                                               |
 | webMethods Integration Server 6.5 SP1   | Yes         |                                               |
