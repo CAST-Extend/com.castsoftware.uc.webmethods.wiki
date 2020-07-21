@@ -6,12 +6,11 @@ Welcome to the com.castsoftware.uc.webmethods wiki!
 
 # Table of content
 - [Description](#description)
-- [In what situation should you install this extension?](#situation)
 - [Compatibility](#compatibility)
 - [Prerequisites & Installation](#Prerequisites)
 - [How to use](#Operation)
 - [What results can you expect?](#expect)
-   - [List of object types][#objectTypes)
+   - [List of object types](#objectTypes)
    - [List of quality rules](#rules)
 - [Known Limitations and Possible evolutions](#Limitations)
 - [Version Of Documentation used](#VersionOfDoc)
