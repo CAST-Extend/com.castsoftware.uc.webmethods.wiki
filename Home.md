@@ -4,6 +4,20 @@ Welcome to the com.castsoftware.uc.webmethods wiki!
 ***
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
 
+# Table of content
+- [Description](#description)
+- [In what situation should you install this extension?](#situation)
+- [Compatibility](#compatibility)
+- [Prerequisites & Installation](#Prerequisites)
+- [How to use](#Operation)
+- [What results can you expect?](#expect)
+   - [List of object types][#objectTypes)
+   - [List of quality rules](#rules)
+- [Known Limitations and Possible evolutions](#Limitations)
+- [Version Of Documentation used](#VersionOfDoc)
+- [Release Notes](#RNs)
+
+<a name="description"></a>
 # 1. Description
 This extension analyzes **webMethods Integration Server** applications. The extension should be used in the following situation:
 The application boundary has webMethods Integration Server source code.
@@ -28,7 +42,7 @@ This extension provides the following support:
 | -----------------------|:----:|:------:|:--------: |
 | ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png) |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)    | 
 
-
+<a name="compatibility"></a>
 # 2. Compatibility
 
 ## 2.0 Language versions compatibility
@@ -42,10 +56,6 @@ This extension provides the following support:
 | webMethods Integration Server 6.5 SP1   | Yes         |                                               |
 | webMethods Integration Server 6.1       | Yes         |                                               |
 | webMethods Integration Server 6.0.1     | Yes         | Used to develop the solution, in 2006         |
-
-
-                                            
-
 
 ## 2.1 CAST AIP Compatibility
 
@@ -71,7 +81,8 @@ No additional information available
 | February 2016    | 7.3.5        | 3.1 + custom postprocessor  |  see AGR      |
 | 2018-2019        | 8.3.6        | 3.1 + custom postprocessor  |  see AGR      |
 | July 2020        | 8.3.16       | 3.1 + custom postprocessor  |  see AGR      |
- 
+
+<a name="Prerequisites"></a>
 # 3. Prerequisites & Installation
 
 ## 3.1 Prerequisites
@@ -85,7 +96,7 @@ The following table gives the complete list of technical prerequisites to be me
 * For AIP 8.0.x to 8.2.x, **Edit** Dashboard Service and **Import Assessment Model** (from CENTRAL to MNGT schema)
 ** This last step is no more required with AIP 8.3+
 
-
+<a name="Operation"></a>
 # 4. How to use
 
 ## 4.1 Features and Environment
@@ -120,6 +131,8 @@ If you deliver the IntegrationServer directory, purge all directories (logs, dat
 ### Pre-processors for UAs/UIs
 Preprocessing of source code has to be launched before source code delivery.
 
+
+<a name="expect"></a>
 # 5. What results can be expected
 Once the analysis/snapshot generation has completed. The following objects and links will be available in the Analysis Service.
 In addition, the following Quality Rules and technical sizes will be available is CAST Dashboards 
@@ -127,6 +140,7 @@ In addition, the following Quality Rules and technical sizes will be available i
 ## 5.1 Outputs
 No additional information is available
 
+<a name="objectTypes"></a>
 ## 5.2 Object types
 
 Upon analysis of webMethods flow (IS) and Modeler export files, the following objects can be created:
@@ -179,6 +193,7 @@ Upon analysis of webMethods flow (IS) and Modeler export files, the following ob
 The list of links can been be reverse engineered from the metamodel.xml.
 Documenting is a WIP.
 
+<a name="rules"></a>
 ## 5.4 Quality Rules
 
 ### List of quality rules - per technical criteria
@@ -298,22 +313,35 @@ Documenting is a WIP.
 | ------------|:----------------------------------------------------------------------------------------------|
 | 2000158     | webMethods: Limit the size of flow services                                                   |
 
-
-# 6. Known Limitations
+<a name="Limitations"></a>
+# 6. Known Limitations and Possible evolutions
   
-## 6.1 Limitations
+# 6.1 Limitations
 * adapters outside of JDC and SAP are not taken into account  
 * new features introduced in wM 8.x and 9.x are not detected
 * TBC
 
-## 6.2 Possible evolutions
+# 6.2 Possible evolutions
 * integrated the postprocessing inside the preprocessor, in one unique process.  
 * Update in TOOLS/1_PREPROCESSOR/Webmethods.cfg the List of packages to considered wM public packages and that are not analyzed and create entries for 700,800,900, 1000 versions of wM.  
 
+<a name="RNs"></a>
 # 7. Components Present in the Package
 The following list indicates all the elements/components of the technical package.
-* configuration folder : This folder contains the definition of the custom metamodel  
+* configuration folder : This folder contains the definition of the custom metamodel as well as metric for MAv2
 * InstallScripts folder : This folder contains the custom Metric Tree and PL/pgSQL functions for the quality rules
+* TOOLS folder : This folder contains the preprocessor and postprocessor executables and configuration files   
 
+<a name="VersionOfDoc"></a>
 # 8. Version of Documentation Used
 Version 2.1 of "Extension - Template description page" is used for this document.  
+
+<a name="RNs"></a>
+## Release Notes
+
+## Version 1.0.0 Release Notes
+* Initial release - june 2006    
+
+## Version 4.0.2 Release Notes
+* Migration to 8.3.x    
+* Tests on AIP 8.3.25 with CMS    
