@@ -316,20 +316,22 @@ Documenting is a WIP.
 # 6. Known Limitations and Possible evolutions
   
 # 6.1 Limitations
-* adapters outside of JDC and SAP are not taken into account  
-* new features introduced in wM 8.x and 9.x are not detected
+* adapters outside of JDBC and SAP are not taken into account in v4.0.x  
+* analysis of adapter SAP connection is broken (see message `INFO   Unknown Adapter Type WmSAP for node MY_APP:Acme_commun_connexion.sap:connNode_cnx_adapter_sap.....`) for v4.0.2 and 4.0.3. WIP to fix this.     
+* new features introduced in wM 7.x to 10.x are not detected    
 * TBC
 
 # 6.2 Possible evolutions
-* integrated the postprocessing inside the preprocessor, in one unique process.  
-* Update in TOOLS/1_PREPROCESSOR/Webmethods.cfg the List of packages to considered wM public packages and that are not analyzed and create entries for 700,800,900, 1000 versions of wM.  
+* More automation : integrate the postprocessing inside the preprocessor, in one unique process.  
+* Update in TOOLS/1_PREPROCESSOR/Webmethods.cfg the List of packages to considered wM public packages and that are not analyzed and create entries for 700, 800, 900, 1000 versions of wM.  
 
 <a name="RNs"></a>
 # 7. Components Present in the Package
 The following list indicates all the elements/components of the technical package.
-* configuration folder : This folder contains the definition of the custom metamodel as well as metric for MAv2
-* InstallScripts folder : This folder contains the custom Metric Tree and PL/pgSQL functions for the quality rules
-* TOOLS folder : This folder contains the preprocessor and postprocessor executables and configuration files   
+* configuration folder : This folder contains the definition of the custom metamodel as well as metrics for MAv2.   
+* InstallScripts folder : This folder contains the custom Metric Tree and PL/pgSQL functions for the quality rules.  
+* MasterFiles folder : This folder will contain the Master File (WIP as of v4.0.2).     
+* TOOLS folder : This folder contains the preprocessor and postprocessor executables and configuration files.   
 
 <a name="VersionOfDoc"></a>
 # 8. Version of Documentation Used
@@ -338,9 +340,26 @@ Version 2.1 of "Extension - Template description page" is used for this documen
 <a name="RNs"></a>
 ## Release Notes
 
-## Version 1.0.0 Release Notes
-* Initial release - june 2006    
+## Version 1.0.0 Release Notes  
+* June 2006
+* Initial release    
+* Developed and tested on AIP v5.x      
+
+## Version 3.1.0 Release Notes
+* December 2011   
+* Compatibility with CAST v7.0.x 
+
+## Version 3.2.0 Release Notes
+* June 2012
+* Migration to CSS (for the custom rules)    
+* not packaged, not published    
+
+## Version 3.3.0 Release Notes
+* February 2016   
+* Migration to 7.3.5 (postprocessor BAT script to create an .uaxdirectory)
+* not packaged, not published   
 
 ## Version 4.0.2 Release Notes
-* Migration to 8.3.x    
+* July 2020    
+* Migration to 8.3.x : packaging with pck files, and numerous fixes in packaging.   
 * Tests on AIP 8.3.25 with CMS    
