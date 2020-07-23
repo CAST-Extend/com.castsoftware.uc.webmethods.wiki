@@ -1,5 +1,5 @@
 Welcome to the com.castsoftware.uc.webmethods wiki!
->Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users "Progress Extension" by IT professionals experienced in operating CAST AIP platform for Application analysis.
+>Target audience: This document is to be used in the use of Technology Extension for webMethods made available by the Community of CAST Users by IT professionals experienced in operating CAST AIP platform for Application analysis.
 
 ***
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
@@ -23,7 +23,7 @@ The application boundary has webMethods Integration Server source code.
 
 ## 1.1 Version
 
-* Version: 3.3.0  (TBC)
+* See Release Notes at the bottom of the WiKi.   
 
 ## 1.2 Use cases
 
@@ -49,7 +49,7 @@ This extension provides the following support:
 | webMethods Version                      | Supported   | Comment                                       |
 | --------------------------------------  | ----------- |  -------------------------------------------- |
 | webMethods Integration Server 10.x      | Yes         | 10.3 analyzed regularly in 2020               |
-| webMethods Integration Server 9.x       | Yes         | 9.12.0.0.91 to be analyzed in August 2020           |
+| webMethods Integration Server 9.x       | Yes         | 9.12.0.0.91 analyzed (tests) in July 2020     |
 | webMethods Integration Server 8.0       | Yes         |                                               |
 | webMethods Integration Server 7.1.x     | Yes         |                                               |
 | webMethods Integration Server 6.5 SP1   | Yes         |                                               |
@@ -66,7 +66,7 @@ It is not compatible with AIP Console as of Console 1.17.1 / july 2020. See [Con
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 | Oracle | Microsoft |
+| CAST AIP release       | CSS2 and CSS3 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
@@ -80,6 +80,7 @@ No additional information available
 | February 2016    | 7.3.5        | 3.1 + custom postprocessor  |  see AGR      |
 | 2018-2019        | 8.3.6        | 3.1 + custom postprocessor  |  see AGR      |
 | July 2020        | 8.3.16       | 3.1 + custom postprocessor  |  see AGR      |
+| July 2020        | 8.3.25       | 4.0.2, 4.0.3                |  see AGR      |
 
 <a name="Prerequisites"></a>
 # 3. Prerequisites & Installation
@@ -103,7 +104,7 @@ TBD
 
 ## 4.2 Analysis Strategy
 This analyzer relies on a preprocessor to analyze webMethods export files (packages).
-Then, the .uax files will be delivered through the DMT, and a **Universal Analyzer job** will process the object and links instances.
+Then, the .uax files will be delivered through the DMT 'Generic Extractor' entry, and a **Universal Importer job** will import the objects and links instances.
 
 ## 4.3 Extension of Technology Coverage, with UA/UI
 In case of UA/UI, the Extension is extending technology coverage for CAST operations. The specifics below indicate how to operate such Extension.
@@ -114,21 +115,42 @@ The source code for webMethods IS need to be submitted to preprocessing with th
 | ------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
 | Flow services| flow.xml, node.ndf, node.idf, ...  | Mandatory  |                                                     |
 | Java services| *.java                             | Mandatory  |                                                     |
-| ACL files    | *_nodeACLS.xml                     | Optional   | If absent, then simply ignore or disable the quality rule XXXX |
-| Connection definition files| *.xml                | Optional   | If absent, then simply ignore or disable the quality rule XXXX |
+| ACL files    | *_nodeACLS.xml                     | Optional   | If absent, then simply ignore or disable the quality rule webMethods: ACL Services Settings; ID=2000038|
+| Connection definition files| *.xml                | Optional   | If absent, then simply ignore or disable the quality rule webMethods: Don't mix explicit and implicit transactions; ID=2000156|
 
 The folder structure must be same as under IntegrationServer root folder :     
 webMethods6   
-    IntegrationServer   
-         lib    
-         packages    
+-----IntegrationServer   
+----------lib    
+----------packages    
   
 The packages folder contains the standard (pub, wm, …) and customer specific packages.     
 If you deliver the IntegrationServer directory, purge all directories (logs, datastore, doc, …) except packages and lib (especially the logs directory!).
 
+The ACL file : Simply place them in the packages directory.   
+The Connection definition files : Simply place them in the packages directory.
+
 
 ### Pre-processors for UAs/UIs
 Preprocessing of source code has to be launched before source code delivery.
+
+1. Go to (or duplicate in a work folder)  TOOLS\1_PREPROCESSOR	
+2. Adapt the configuration file   
+3. Make sure the wMPrivateServices.cfg file is in the same directory  
+4. Launch the WebMethods Extractor    
+5. Extraction starts and executes the steps for all configured objects. This step can take up to 60 minutes depending on the number of packages you are extracting. A progress bar shows you the progress of the extraction.   
+
+6 Inspect carefuly the Extractor log : file WebMethods_MY_PROJECT.log saved in \OUTPUT\UAX folder.   
+7. Go to (or duplicate in a work folder)  TOOLS\1p_POSTPROCESSOR_for_7.3+   
+8. Adapt variables at the being the of teh BAT script   
+9. Run 01bis_For_DMT_7.3+_Generate_UAXdirectory_for_webMethods.bat
+10. Remove the wm_is_project instance from first .uax file  (1_WEBMETHODS_base.uax in \OUTPUT\UAX folder)  
+11. Adapt provided !WM_Project.uax file defining the wm_is_project instance  
+
+### Analysis configuration in CMS / DMT :  
+In CMS, add a Version.
+In DMT, add a package of type `Generic Extration`.  
+Configure with `!wM_for_8.3.x_Extraction.uaxdirectory` and project type `wm_is_project`.  
 
 
 <a name="expect"></a>
@@ -362,4 +384,13 @@ Version 2.1 of "Extension - Template description page" is used for this documen
 ## Version 4.0.2 Release Notes
 * July 2020    
 * Migration to 8.3.x : packaging with pck files, and numerous fixes in packaging.   
-* Tests on AIP 8.3.25 with CMS    
+* Documentation in GitHub WiKi (this page)    
+* Tests on AIP 8.3.25 with CMS : creation of wm_is_project is manual, QR ID range is at 2000000, .... but end to end analysis is validated  
+* Java services not tested   
+* Published on CAST Extend NG   
+
+## Version 4.0.3 Release Notes
+* July 2020    
+* Creation of Master Files.
+* Relocation of QR ID range to 150300-1503999. 
+* WIP   
