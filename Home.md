@@ -385,12 +385,12 @@ Version 2.1 of "Extension - Template description page" is used for this documen
 * July 2020    
 * Migration to 8.3.x : packaging with pck files, and numerous fixes in packaging.   
 * Documentation in GitHub WiKi (this page)    
-* Tests on AIP 8.3.25 with CMS : creation of wm_is_project is manual, QR ID range is at 2000000, .... but end to end analysis is validated  
+* Tests on AIP 8.3.25 with CMS : creation of wm_is_project is manual, QR ID range is at 2000000, .... but end to end analysis is performed.    
 * Java services not tested   
-* Published on CAST Extend NG   
+  
 
 ## Version 4.0.3 Release Notes
 * July 2020    
 * Creation of Master Files.
-* Relocation of QR ID range to 150300-1503999. 
-* WIP   
+* Relocation of QR ID range to 1503000-1503999. 
+* Published on CAST Extend NG - then REMOVED from Extend NG.    Too many missing links...     
