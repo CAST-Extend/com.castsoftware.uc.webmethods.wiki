@@ -138,17 +138,17 @@ Preprocessing of source code has to be launched before source code delivery.
 2. Adapt the configuration file   
 3. Make sure the wMPrivateServices.cfg file is in the same directory  
 4. Launch the WebMethods Extractor    
-5. Extraction starts and executes the steps for all configured objects. This step can take up to 60 minutes depending on the number of packages you are extracting. A progress bar shows you the progress of the extraction.   
-
-6 Inspect carefuly the Extractor log : file WebMethods_MY_PROJECT.log saved in \OUTPUT\UAX folder.   
+5. Extraction starts and executes the steps for all configured objects. This step can take 10-30 or 60 minutes.      
+6. Inspect carefuly the Extractor log : file WebMethods_MY_PROJECT.log saved in \OUTPUT\UAX folder.   
 7. Go to (or duplicate in a work folder)  TOOLS\1p_POSTPROCESSOR_for_7.3+   
-8. Adapt variables at the being the of teh BAT script   
-9. Run 01bis_For_DMT_7.3+_Generate_UAXdirectory_for_webMethods.bat
-10. Remove the wm_is_project instance from first .uax file  (1_WEBMETHODS_base.uax in \OUTPUT\UAX folder)  
-11. Adapt provided !WM_Project.uax file defining the wm_is_project instance  
+8. Adapt variables at the top of the BAT script 01bis_For_DMT_7.3+_Generate_UAXdirectory_for_webMethods.bat   
+9. Run the BAT script    
+10. Move geerated .uaxdirectory to the folder having the .uax files    
+11. Remove the wm_is_project instance from first .uax file  (1_WEBMETHODS_base.uax in \OUTPUT\UAX folder)  
+12. Adapt the provided !WM_Project.uax file defining the wm_is_project instance  
 
 ### Analysis configuration in CMS / DMT :  
-In CMS, add a Version.
+In CMS, add a Version.  
 In DMT, add a package of type `Generic Extration`.  
 Configure with `!wM_for_8.3.x_Extraction.uaxdirectory` and project type `wm_is_project`.  
 
@@ -388,9 +388,12 @@ Version 2.1 of "Extension - Template description page" is used for this documen
 * Tests on AIP 8.3.25 with CMS : creation of wm_is_project is manual, QR ID range is at 2000000, .... but end to end analysis is performed.    
 * Java services not tested   
   
-
 ## Version 4.0.3 Release Notes
 * July 2020    
 * Creation of Master Files.
 * Relocation of QR ID range to 1503000-1503999. 
 * Published on CAST Extend NG - then REMOVED from Extend NG.    Too many missing links...     
+
+## Version 4.0.4 Release Notes
+* July or August 2020     
+* Cooking...  
