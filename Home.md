@@ -391,11 +391,9 @@ Version 2.1 of "Extension - Template description page" is used for this documen
 * Java services not tested   
   
 ## Version 4.0.3 Release Notes
-* July 2020    
+* July-October 2020    
 * Creation of Master Files.
 * Relocation of QR ID range to 1503000-1503999. 
-* Published on CAST Extend NG - then REMOVED from Extend NG.    Too many missing links...     
-
-## Version 4.0.4 Release Notes
-* July or August 2020     
-* Cooking...  
+* Documentation of postprocessing (in 2 phases)
+* Published on CAST Extend
+ 
