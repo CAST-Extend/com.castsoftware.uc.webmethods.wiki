@@ -134,18 +134,20 @@ The Connection definition files : Simply place them in the packages directory.
 ### Pre-processors for UAs/UIs
 Preprocessing of source code has to be launched before source code delivery.
 
-1. Go to (or duplicate in a work folder)  TOOLS\1_PREPROCESSOR	
-2. Adapt the configuration file   
+1. **Go to** (or duplicate in a work folder)  TOOLS\1_PREPROCESSOR	
+2. **Adapt** the configuration file   
 3. Make sure the wMPrivateServices.cfg file is in the same directory  
-4. Launch the WebMethods Extractor    
-5. Extraction starts and executes the steps for all configured objects. This step can take 10-30 or 60 minutes.      
-6. Inspect carefuly the Extractor log : file WebMethods_MY_PROJECT.log saved in \OUTPUT\UAX folder.   
-7. Go to (or duplicate in a work folder)  TOOLS\1p_POSTPROCESSOR_for_7.3+   
-8. Adapt variables at the top of the BAT script 01bis_For_DMT_7.3+_Generate_UAXdirectory_for_webMethods.bat   
-9. Run the BAT script    
-10. Move geerated .uaxdirectory to the folder having the .uax files    
+4. **Launch** the WebMethods Extractor    
+5. **Extraction starts** and executes the steps for all configured objects. This step can take 10-30 or 60 minutes.      
+6. **Inspect** carefuly the Extractor log : file WebMethods_MY_PROJECT.log saved in \OUTPUT\UAX folder.   
+7. **Go to** (or duplicate in a work folder)  TOOLS\1p_POSTPROCESSOR_for_7.3+   
+8. **Adapt** variables at the top of the BAT script 01bis_For_DMT_7.3+_Generate_UAXdirectory_for_webMethods.bat   
+9. Run the BAT script for root folder    
+10. Move generated .uaxdirectory to the folder having the .uax files    
 11. Remove the wm_is_project instance from first .uax file  (1_WEBMETHODS_base.uax in \OUTPUT\UAX folder)  
-12. Adapt the provided !WM_Project.uax file defining the wm_is_project instance  
+12. Repeat steps 8. to 10. for the nodeUAX folder .uax file postprocessing
+13. Merge the 2 .uaxdirectory files
+14. Adapt the provided !WM_Project.uax file defining the wm_is_project instance  
 
 ### Analysis configuration in CMS / DMT :  
 In CMS, add a Version.  
