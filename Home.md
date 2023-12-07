@@ -58,15 +58,15 @@ This extension provides the following support:
 
 ## 2.1 CAST AIP Compatibility
 
-This extension is compatible with **AIP from 7.3.0 to 8.3.25**, and will be also in future versions.
-It relies on `Universal Importer`, and on `DMT Generic Extractor` entry.
-It is not compatible with AIP Console as of Console 1.17.1 / july 2020. See [Console limitations](https://doc.castsoftware.com/display/AIPCONSOLE/Current+constraints+and+limitations#Currentconstraintsandlimitations-AIPConsoledoesnotsupportalltechnologiesalreadysupportedbyCASTAIP). 
+This extension is compatible with **AIP from 7.3.0 to 8.3.55**, and will be also in future versions.
+It relies on `Universal Importer`, and on DMT' `Generic Extraction` entry.
+It is still not compatible with CAST Imaging Console as of Console 2.11.0-beta1 / dec 2023. See [Console limitations](https://doc.castsoftware.com/display/AIPCONSOLE/Current+constraints+and+limitations#Currentconstraintsandlimitations-AIPConsoledoesnotsupportalltechnologiesalreadysupportedbyCASTAIP). 
 
 # Supported DBMS servers
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 and CSS3 | Oracle | Microsoft |
+| CAST AIP release       | CSS3 and CSS4 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
@@ -151,7 +151,7 @@ Preprocessing of source code has to be launched before source code delivery.
 
 ### Analysis configuration in CMS / DMT :  
 In CMS, add a Version.  
-In DMT, add a package of type `Generic Extration`.  
+In DMT, add a package of type `Generic Extraction`.  
 Configure with `!wM_for_8.3.x_Extraction.uaxdirectory` and project type `wm_is_project`.  
 
 
