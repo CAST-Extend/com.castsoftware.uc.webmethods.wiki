@@ -396,4 +396,7 @@ Version 2.1 of "Extension - Template description page" is used for this documen
 * Relocation of QR ID range to 1503000-1503999. 
 * Documentation of postprocessing (in 2 phases)
 * Published on CAST Extend
- 
+
+## Version 4.0.4 Release Notes
+* December 2023
+* Fix automatic installation in MNGT schema (Assessment model). In previous release, the metric was installed in Central only by a scoped import.     
