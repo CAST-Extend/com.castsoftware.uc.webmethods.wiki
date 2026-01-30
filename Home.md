@@ -400,4 +400,4 @@ Version 2.1 of "Extension - Template description page" is used for this documen
 
 ## Version 4.0.4 Release Notes
 * December 2023
-* Fix automatic installation in MNGT schema (Assessment model). In previous release, the metric was installed in Central only by a scoped import.     
+* Fix automatic installation in MNGT schema (Assessment model). In previous release, the metric tree was installed in Central only, by a scoped import.     
