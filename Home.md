@@ -48,6 +48,7 @@ This extension provides the following support:
 
 | webMethods Version                      | Supported   | Comment                                       |
 | --------------------------------------  | ----------- |  -------------------------------------------- |
+| webMethods Microservices Runtime (MSR)  | Likely not  | Since 10.1–10.3, first called “Microservices Container” |
 | webMethods Integration Server 11.x      | Likely      | 11.0 announced 6 déc. 2023                    |
 | webMethods Integration Server 10.x      | Yes         | 10.3 analyzed regularly in 2020               |
 | webMethods Integration Server 9.x       | Yes         | 9.12.0.0.91 analyzed (tests) in July 2020     |
